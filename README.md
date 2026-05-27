@@ -1,6 +1,6 @@
 # Auth App (NestJS + TypeORM + MySQL + JOSE JWT)
 
-Backend for Auth and Users CRUD APIs using NestJS.
+Auth and Users CRUD APIs using NestJS.
 
 ## Tech Stack
 
